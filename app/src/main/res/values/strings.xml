@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Universal Downloader</string>
+    <string name="tab_direct">رابط مباشر</string>
+    <string name="tab_browser">المتصفح الذكي</string>
+    <string name="tab_downloads">التحميلات</string>
+    <string name="tab_active">قيد التحميل</string>
+    <string name="tab_completed">المكتملة والسجل</string>
+
+    <string name="direct_download_title">تحميل عبر رابط مباشر</string>
+    <string name="direct_download_desc">أدخل رابط الملف المباشر أو بث HLS (M3U8) لبدء التحميل فوراً</string>
+    <string name="url_input_hint">https://example.com/file.mp4</string>
+    <string name="filename_input_hint">اسم الملف (اختياري مع الامتداد)</string>
+    <string name="btn_start_download">بدء التحميل</string>
+    <string name="btn_paste">لصق</string>
+    <string name="btn_clear">مسح</string>
+
+    <string name="browser_search_hint">ابحث أو أدخل رابط الموقع…</string>
+    <string name="sniffed_media_title">الوسائط المكتشفة في الصفحة</string>
+    <string name="no_media_detected">لم يتم اكتشاف وسائط بعد، تصفح أو شغل الفيديو لاقتناص الرابط</string>
+
+    <string name="about_title">حول التطبيق والمطور</string>
+    <string name="developer_name">الأستاذ محمد قادري</string>
+    <string name="developer_role">أستاذ مادة الفيزياء - ثانوية محمد الأخضر فيلالي</string>
+    <string name="developer_location">ولاية غرداية - الجزائر</string>
+    <string name="developer_email">kadri68@gmail.com</string>
+    <string name="developer_phone">0662692987</string>
+
+    <string name="notification_channel_name">خدمة التحميلات</string>
+    <string name="notification_channel_desc">إشعارات تتبع تقدم وسرعة التحميلات في الخلفية</string>
+    <string name="notification_action_pause">إيقاف مؤقت</string>
+    <string name="notification_action_resume">استئناف</string>
+    <string name="notification_action_cancel">إلغاء</string>
+
+    <string name="status_downloading">جارٍ التحميل…</string>
+    <string name="status_paused">متوقف مؤقتاً</string>
+    <string name="status_completed">اكتمل التحميل بنجاح</string>
+    <string name="status_failed">فشل التحميل</string>
+    <string name="status_cancelled">ملغى</string>
+    <string name="status_muxing">جارٍ دمج ومعالجة المقاطع…</string>
+
+    <string name="dialog_confirm_delete">تأكيد الحذف</string>
+    <string name="dialog_delete_message">هل تريد حذف هذا العنصر من السجل؟</string>
+    <string name="dialog_delete_file_checkbox">حذف الملف الفعلي من ذاكرة الهاتف أيضاً</string>
+    <string name="btn_delete">حذف</string>
+    <string name="btn_cancel">إلغاء</string>
+    <string name="btn_open">فتح</string>
+    <string name="btn_share">مشاركة</string>
+    <string name="btn_pause">إيقاف</string>
+    <string name="btn_resume">استئناف</string>
+    <string name="empty_active_downloads">لا توجد تحميلات نشطة حالياً</string>
+    <string name="empty_completed_downloads">سجل التحميلات فارغ</string>
+</resources>
